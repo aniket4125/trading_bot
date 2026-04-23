@@ -1,0 +1,1 @@
+Nothing should be ignored in this case, as the only added file is a source code file (.mq5) which should be tracked in version control.
